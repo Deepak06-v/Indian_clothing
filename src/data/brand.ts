@@ -12,14 +12,14 @@ export interface BrandConfig {
 }
 
 export const BRAND: BrandConfig = {
-  name: "AANGAN",
+  name: "Rajalakshmi",
   tagline: "Rooted in Tradition. Woven for Today.",
   founded: "1994",
   artisanPartners: 1400,
   craftClusters: 18,
   announcement: "Celebrating Indian Craftsmanship | Complimentary Shipping on Orders Above ₹2,999",
   supportPhone: "+91 (0) 11 4982 7200",
-  supportEmail: "care@aanganheritage.com",
+  supportEmail: "care@rajalakshmiheritage.com",
   currency: "INR",
   currencySymbol: "₹",
 };

@@ -93,7 +93,7 @@ export const HeroSection: React.FC = () => {
             <div className="relative aspect-[3/4.2] overflow-hidden jharokha-arch shadow-2xl bg-[#EDE1CF] border-2 border-[#B08A52]">
               <img
                 src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1200&q=85"
-                alt="AANGAN Traditional Indian Heritage Silk Saree Editorial"
+                alt="Rajalakshmi Traditional Indian Heritage Silk Saree Editorial"
                 className="w-full h-full object-cover object-center scale-102 hover:scale-105 transition-transform duration-1000"
               />
               

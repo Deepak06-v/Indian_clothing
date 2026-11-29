@@ -19,7 +19,7 @@ export const HeritagePage: React.FC = () => {
           </div>
 
           <span className="text-xs uppercase tracking-[0.3em] text-[#D4AF37] font-semibold block mb-3">
-            The AANGAN Chronicle
+            The Rajalakshmi Chronicle
           </span>
 
           <h1 className="font-serif-heritage text-4xl sm:text-6xl lg:text-7xl font-medium tracking-tight leading-tight">
@@ -49,10 +49,10 @@ export const HeritagePage: React.FC = () => {
             </h2>
             <div className="space-y-4 text-sm sm:text-base text-[#554035] leading-relaxed">
               <p>
-                In a world turning rapidly towards synthetic haste and ephemeral trends, AANGAN was conceived 
-                as an unhurried sanctuary of permanence. The Sanskrit word <em className="text-[#702B35] font-serif-heritage font-semibold">"Aangan"</em> 
-                evokes the sun-drenched central courtyard of an ancestral Indian home—a sacred space of communal warmth, 
-                heritage celebrations, and timeless rituals.
+                In a world turning rapidly towards synthetic haste and ephemeral trends, Rajalakshmi was conceived 
+                as an unhurried sanctuary of permanence and royal grace. The name <em className="text-[#702B35] font-serif-heritage font-semibold">"Rajalakshmi"</em> 
+                evokes royal auspiciousness, beauty, and sovereign Indian elegance—a tribute to sacred rituals, 
+                heritage celebrations, and timeless artisanal mastery.
               </p>
               <p>
                 Our garments are not mere commercial fashion; they are wearable heirlooms. Each piece requires 

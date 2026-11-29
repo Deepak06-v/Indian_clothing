@@ -48,7 +48,7 @@ const StoreContext = createContext<StoreContextType | undefined>(undefined);
 export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [cart, setCart] = useState<CartItem[]>(() => {
     try {
-      const saved = localStorage.getItem('aangan_cart');
+      const saved = localStorage.getItem('rajalakshmi_cart') || localStorage.getItem('aangan_cart');
       return saved ? JSON.parse(saved) : [
         // Realistic initial item for client demo
         {
@@ -67,7 +67,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
 
   const [wishlist, setWishlist] = useState<string[]>(() => {
     try {
-      const saved = localStorage.getItem('aangan_wishlist');
+      const saved = localStorage.getItem('rajalakshmi_wishlist') || localStorage.getItem('aangan_wishlist');
       return saved ? JSON.parse(saved) : ['p2', 'p9'];
     } catch {
       return [];
@@ -82,7 +82,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
 
   useEffect(() => {
     try {
-      localStorage.setItem('aangan_cart', JSON.stringify(cart));
+      localStorage.setItem('rajalakshmi_cart', JSON.stringify(cart));
     } catch (e) {
       console.error(e);
     }
@@ -90,7 +90,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
 
   useEffect(() => {
     try {
-      localStorage.setItem('aangan_wishlist', JSON.stringify(wishlist));
+      localStorage.setItem('rajalakshmi_wishlist', JSON.stringify(wishlist));
     } catch (e) {
       console.error(e);
     }

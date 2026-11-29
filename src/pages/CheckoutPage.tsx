@@ -45,7 +45,7 @@ export const CheckoutPage: React.FC = () => {
 
   const handlePlaceOrder = (e: React.FormEvent) => {
     e.preventDefault();
-    const generatedId = 'AANGAN-' + Math.floor(100000 + Math.random() * 900000);
+    const generatedId = 'RAJALAKSHMI-' + Math.floor(100000 + Math.random() * 900000);
     setOrderId(generatedId);
     setConfirmedTotal(grandTotal);
     setIsOrdered(true);
@@ -83,7 +83,7 @@ export const CheckoutPage: React.FC = () => {
               <span>Frontend Demonstration Milestone</span>
             </div>
             <p>
-              This is a demonstration portfolio checkout experience for the AANGAN brand presentation. 
+              This is a demonstration portfolio checkout experience for the Rajalakshmi brand presentation. 
               No real monetary charge has been incurred, and no physical garments will be dispatched.
             </p>
           </div>

@@ -21,7 +21,7 @@ export const NewsletterSection: React.FC = () => {
         </div>
 
         <span className="text-xs uppercase tracking-[0.25em] text-[#702B35] font-semibold">
-          The AANGAN Gazette
+          The Rajalakshmi Gazette
         </span>
 
         <h2 className="font-serif-heritage text-3xl sm:text-5xl font-medium text-[#2C221E] mt-2">
