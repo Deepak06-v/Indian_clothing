@@ -329,7 +329,7 @@ export const Navbar: React.FC = () => {
 
               <div className="pt-4 border-t border-[#B08A52]/30 text-xs text-[#76543D]">
                 <p>Support: +91 (0) 11 4982 7200</p>
-                <p className="mt-1">care@rajalakshmiheritage.com</p>
+                <p className="mt-1">care@rajalaxmishowroom.com</p>
               </div>
             </div>
           </div>

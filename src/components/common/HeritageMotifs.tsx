@@ -99,15 +99,15 @@ export const JharokhaArchFrame: React.FC<{ className?: string }> = ({ className 
   );
 };
 
-// Brand Logo component: Rajalakshmi
+// Brand Logo component: Rajalaxmi Showroom
 export const BrandLogo: React.FC<{ size?: 'sm' | 'md' | 'lg'; light?: boolean }> = ({
   size = 'md',
   light = false
 }) => {
   const sizeClasses = {
-    sm: 'text-lg sm:text-xl tracking-[0.16em]',
-    md: 'text-xl sm:text-2xl lg:text-3xl tracking-[0.2em]',
-    lg: 'text-3xl sm:text-4xl lg:text-5xl tracking-[0.22em]'
+    sm: 'text-base sm:text-lg tracking-[0.12em]',
+    md: 'text-lg sm:text-xl lg:text-2xl tracking-[0.14em]',
+    lg: 'text-2xl sm:text-3xl lg:text-4xl tracking-[0.16em]'
   }[size];
 
   const textColor = light ? 'text-[#F6F0E6]' : 'text-[#702B35]';
@@ -122,7 +122,7 @@ export const BrandLogo: React.FC<{ size?: 'sm' | 'md' | 'lg'; light?: boolean }>
           <circle cx="18" cy="18" r="3" fill={light ? '#702B35' : '#F6F0E6'} />
         </svg>
         <span className={`font-serif-heritage font-semibold uppercase ${textColor} ${sizeClasses}`}>
-          RAJALAKSHMI
+          RAJALAXMI SHOWROOM
         </span>
         <svg width="18" height="18" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M18 2C19 10 26 17 34 18C26 19 19 26 18 34C17 26 10 19 2 18C10 17 17 10 18 2Z" fill={motifColor} />

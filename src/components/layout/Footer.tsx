@@ -45,7 +45,7 @@ export const Footer: React.FC = () => {
               <BrandLogo size="lg" light={true} />
             </div>
             <p className="text-sm text-[#EDE1CF]/80 leading-relaxed font-sans max-w-md pt-2">
-              At Rajalakshmi, we revive and celebrate centuries of Indian textile excellence. 
+              At Rajalaxmi Showroom, we revive and celebrate centuries of Indian textile excellence. 
               From the celestial kadhwa looms of Varanasi to the delicate shadow needlecraft 
               of Awadh, we craft timeless silhouettes designed for the connoisseurs of today.
             </p>
@@ -86,7 +86,7 @@ export const Footer: React.FC = () => {
               <span className="w-6 h-[1px] bg-[#B08A52]/50" />
             </h3>
             <ul className="space-y-2.5 text-xs tracking-wider font-sans text-[#EDE1CF]/80">
-              <li><Link to="/heritage" className="hover:text-[#D4AF37] transition-colors">The Rajalakshmi Story</Link></li>
+              <li><Link to="/heritage" className="hover:text-[#D4AF37] transition-colors">The Rajalaxmi Showroom Story</Link></li>
               <li><Link to="/heritage#crafts" className="hover:text-[#D4AF37] transition-colors">18 Craft Clusters</Link></li>
               <li><Link to="/heritage#artisans" className="hover:text-[#D4AF37] transition-colors">Artisan Guild Partnerships</Link></li>
               <li><Link to="/lookbook" className="hover:text-[#D4AF37] transition-colors">Fashion Lookbook</Link></li>

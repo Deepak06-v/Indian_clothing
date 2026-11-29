@@ -21,7 +21,7 @@ export const HomePage: React.FC = () => {
       {/* 3. Featured collection (4-6 heritage creations) */}
       <FeaturedSection />
 
-      {/* 4. Heritage Story Section - The Soul of Rajalakshmi */}
+      {/* 4. Heritage Story Section - The Soul of Rajalaxmi Showroom */}
       <HeritageStorySection />
 
       {/* 5. Shop by Craft traditions (Banarasi, Chikankari, etc.) */}

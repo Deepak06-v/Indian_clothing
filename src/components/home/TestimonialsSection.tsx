@@ -65,7 +65,7 @@ export const TestimonialsSection: React.FC = () => {
 
         {/* Demo Disclaimer */}
         <p className="text-center text-[11px] text-[#76543D]/80 mt-8">
-          * Demonstrative customer testimonials designed for presentation of the Rajalakshmi brand experience.
+          * Demonstrative customer testimonials designed for presentation of the Rajalaxmi Showroom brand experience.
         </p>
 
       </div>

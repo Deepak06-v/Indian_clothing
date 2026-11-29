@@ -46,7 +46,7 @@ export const HeritageStorySection: React.FC = () => {
           <div className="lg:col-span-7 space-y-6 text-left">
             <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.25em] text-[#B08A52]">
               <Sparkles size={14} className="text-[#B08A52]" />
-              <span>The Soul of Rajalakshmi</span>
+              <span>The Soul of Rajalaxmi Showroom</span>
             </div>
 
             <h2 className="font-serif-heritage text-3xl sm:text-5xl lg:text-6xl font-medium text-[#2C221E] leading-[1.15]">
@@ -59,7 +59,7 @@ export const HeritageStorySection: React.FC = () => {
             <div className="space-y-4 text-sm sm:text-base text-[#554035] font-sans leading-relaxed">
               <p>
                 India’s heritage lives in its colours, its textiles, and the hands that bring them to life. 
-                At Rajalakshmi, we celebrate the beauty of traditional craftsmanship by bringing timeless Indian 
+                At Rajalaxmi Showroom, we celebrate the beauty of traditional craftsmanship by bringing timeless Indian 
                 clothing into the wardrobes of today.
               </p>
               <p className="text-xs sm:text-sm text-[#76543D]">

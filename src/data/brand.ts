@@ -12,14 +12,14 @@ export interface BrandConfig {
 }
 
 export const BRAND: BrandConfig = {
-  name: "Rajalakshmi",
+  name: "Rajalaxmi Showroom",
   tagline: "Rooted in Tradition. Woven for Today.",
   founded: "1994",
   artisanPartners: 1400,
   craftClusters: 18,
   announcement: "Celebrating Indian Craftsmanship | Complimentary Shipping on Orders Above ₹2,999",
   supportPhone: "+91 (0) 11 4982 7200",
-  supportEmail: "care@rajalakshmiheritage.com",
+  supportEmail: "care@rajalaxmishowroom.com",
   currency: "INR",
   currencySymbol: "₹",
 };

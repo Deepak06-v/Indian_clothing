@@ -19,7 +19,7 @@ export const HeritagePage: React.FC = () => {
           </div>
 
           <span className="text-xs uppercase tracking-[0.3em] text-[#D4AF37] font-semibold block mb-3">
-            The Rajalakshmi Chronicle
+            The Rajalaxmi Showroom Chronicle
           </span>
 
           <h1 className="font-serif-heritage text-4xl sm:text-6xl lg:text-7xl font-medium tracking-tight leading-tight">
@@ -49,8 +49,8 @@ export const HeritagePage: React.FC = () => {
             </h2>
             <div className="space-y-4 text-sm sm:text-base text-[#554035] leading-relaxed">
               <p>
-                In a world turning rapidly towards synthetic haste and ephemeral trends, Rajalakshmi was conceived 
-                as an unhurried sanctuary of permanence and royal grace. The name <em className="text-[#702B35] font-serif-heritage font-semibold">"Rajalakshmi"</em> 
+                In a world turning rapidly towards synthetic haste and ephemeral trends, Rajalaxmi Showroom was conceived 
+                as an unhurried sanctuary of permanence and royal grace. The name <em className="text-[#702B35] font-serif-heritage font-semibold">"Rajalaxmi"</em> 
                 evokes royal auspiciousness, beauty, and sovereign Indian elegance—a tribute to sacred rituals, 
                 heritage celebrations, and timeless artisanal mastery.
               </p>
